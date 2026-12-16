@@ -1,6 +1,13 @@
 name: Update Adelaide Metro GTFS & Pages
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'public/**'
+      - 'scripts/**'
+      - '.github/workflows/update-gtfs.yml'
   schedule:
     # 3:00 AM ACST (UTC+9:30 -> 17:30 UTC previous day)
     - cron: '30 17 * * *'
@@ -39,7 +46,7 @@ jobs:
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload public/ (GTFS feed + Privacy Policy)
+      - name: Upload public/ (GTFS feed, Privacy Policy & Support)
         uses: actions/upload-pages-artifact@v3
         with:
           path: public
