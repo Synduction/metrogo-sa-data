@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MetroGo SA — Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --surface-soft: #f8fafc;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0096d6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0a0d12;
+        --card: #14181f;
+        --surface-soft: #1b212b;
+        --text: #f5f7fa;
+        --muted: #9aa4b2;
+        --border: #242b36;
+        --accent: #38bdf8;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px 48px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin: 0 0 4px;
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0 0 24px;
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 1.1rem;
+      color: var(--accent);
+    }
+    p, li {
+      color: var(--text);
+      font-size: 0.96rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    details {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.96rem;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    summary::-webkit-details-marker {
+      display: none;
+    }
+    summary::after {
+      content: "+";
+      color: var(--accent);
+      font-size: 1.15rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    details[open] summary::after {
+      content: "−";
+    }
+    details p {
+      margin: 10px 0 2px;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    .swatch-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .line-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+    .note {
+      background: rgba(0, 150, 214, 0.08);
+      border: 1px solid rgba(0, 150, 214, 0.25);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-top: 12px;
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>MetroGo SA Support</h1>
+    <p class="updated">Help, troubleshooting, and contact details for the Adelaide public transport companion app.</p>
+
+    <h2>1. Frequently Asked Questions</h2>
+
+    <details open>
+      <summary>How do Hop-Off Alerts work?</summary>
+      <p>
+        When planning a journey or viewing a live service, tap <strong>Hop on</strong> and choose the stop
+        where you want to get off. You can choose whether MetroGo SA alerts and vibrates <strong>1 stop</strong> or
+        <strong>2 stops</strong> before your exit in <strong>Settings &rarr; Hop-Off Warning</strong> or directly from
+        the active trip bar. Background tracking stops automatically once you arrive or when you tap <strong>End Ride</strong>.
+      </p>
+    </details>
+
+    <details>
+      <summary>How often are timetables updated?</summary>
+      <p>
+        MetroGo SA includes built-in offline timetables and automatically checks for updated Adelaide Metro GTFS
+        schedules synced nightly. You can also check for updates manually anytime under
+        <strong>Settings &rarr; Timetable Schedule &rarr; Check</strong>.
+      </p>
+    </details>
+
+    <details>
+      <summary>Not receiving lock-screen alerts or live GPS updates?</summary>
+      <p>
+        Make sure both <strong>Location</strong> and <strong>Notifications</strong> are allowed for MetroGo SA in your
+        device settings, and check that <strong>Offline Timetable Mode</strong> is turned off in app Settings. On
+        Android devices with strict battery savers, setting MetroGo SA battery usage to <em>Unrestricted</em> helps
+        ensure timely lock-screen hop-off vibrations.
+      </p>
+    </details>
+
+    <details>
+      <summary>What do the Adelaide rail line colours mean?</summary>
+      <p>
+        Train badges, live map markers, and timetable headers match official Adelaide Metro rail line colours:
+      </p>
+      <div class="swatch-row">
+        <span class="line-pill" style="background:#9E1B32;">Gawler</span>
+        <span class="line-pill" style="background:#EA580C;">Seaford &amp; Flinders</span>
+        <span class="line-pill" style="background:#509E2F;">Belair</span>
+        <span class="line-pill" style="background:#007DC3;">Outer Harbor &amp; Grange</span>
+      </div>
+    </details>
+
+    <h2>2. Data Sources &amp; Disclaimer</h2>
+    <ul>
+      <li>
+        <strong>Schedules &amp; Live Vehicles:</strong> Adelaide Metro GTFS &amp; GTFS-Realtime feeds,
+        &copy; Government of South Australia (Department for Infrastructure and Transport), licensed under CC BY 4.0.
+      </li>
+      <li>
+        <strong>Maps &amp; Address Search:</strong> Esri, OpenStreetMap contributors, and OpenStreetMap Nominatim.
+      </li>
+    </ul>
+    <div class="note">
+      MetroGo SA is an independent application and is not affiliated with, sponsored by, or endorsed
+      by Adelaide Metro or the Government of South Australia.
+    </div>
+
+    <h2>3. Contact &amp; Bug Reports</h2>
+    <p>
+      Spotted an issue with a stop, timetable, or live trip alert? When getting in touch, please include your
+      <strong>device model</strong>, the <strong>route or stop name</strong>, and roughly <strong>what time</strong>
+      it occurred.
+    </p>
+    <p>
+      Contact developer:
+      <strong>321973809+Synduction@users.noreply.github.com</strong>
+      <em>(replace with your dedicated support email before publishing)</em>.
+    </p>
+
+    <h2>4. Privacy</h2>
+    <p>
+      <a href="./privacy-policy.html">Read the MetroGo SA Privacy Policy</a>
+    </p>
+  </main>
+</body>
+</html>
